@@ -19,3 +19,9 @@ data/cache/
 
 # OS files
 .DS_Store
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
