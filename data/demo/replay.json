@@ -1,0 +1,155 @@
+{
+  "trip_id": 1,
+  "corridor_id": 1,
+  "direction": "forward",
+  "seed": 42,
+  "source": "simulated",
+  "data_source_label": "SIMULATED - Synthetic vehicle trajectory for planning demonstration only",
+  "time_shifted": true,
+  "requested_time_shift": "19:00",
+  "events_count": 5,
+  "alerts_fired_count": 5,
+  "events": [
+    {
+      "zone_id": 1,
+      "section_id": "SEC-001",
+      "section_name": "Unnamed section km 2.2",
+      "direction": "forward",
+      "first_lead_in_entry": {
+        "chainage_m": 1250.0,
+        "timestamp": "2026-01-15T19:01:02.947510+05:30",
+        "speed_kmh": 70.96,
+        "source": "simulated"
+      },
+      "active_window": "18:00-22:00",
+      "active_window_met": true,
+      "suppressed": false,
+      "alert_event": {
+        "fired": true,
+        "reason": "Alert fired: lead-in zone entered within active window.",
+        "timestamp": "2026-01-15T19:01:02.947510+05:30",
+        "reference_speed_kmh": 50,
+        "message_en": "Caution: Approaching Unnamed section km 2.2 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 2.2 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964"
+      },
+      "speed_at_alert_kmh": 70.96,
+      "speed_at_section_entry_kmh": 50.88,
+      "min_speed_inside_section_kmh": 50.09,
+      "data_source": "SIMULATED",
+      "time_shift_flag": "TIME-SHIFTED FOR DEMO"
+    },
+    {
+      "zone_id": 5,
+      "section_id": "SEC-002",
+      "section_name": "Unnamed section km 3.4",
+      "direction": "forward",
+      "first_lead_in_entry": {
+        "chainage_m": 2350.0,
+        "timestamp": "2026-01-15T19:02:00.244809+05:30",
+        "speed_kmh": 50.51,
+        "source": "simulated"
+      },
+      "active_window": "18:00-22:00",
+      "active_window_met": true,
+      "suppressed": false,
+      "alert_event": {
+        "fired": true,
+        "reason": "Alert fired: lead-in zone entered within active window.",
+        "timestamp": "2026-01-15T19:02:00.244809+05:30",
+        "reference_speed_kmh": 50,
+        "message_en": "Caution: Approaching Unnamed section km 3.4 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 3.4 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964"
+      },
+      "speed_at_alert_kmh": 50.51,
+      "speed_at_section_entry_kmh": 50.69,
+      "min_speed_inside_section_kmh": 50.55,
+      "data_source": "SIMULATED",
+      "time_shift_flag": "TIME-SHIFTED FOR DEMO"
+    },
+    {
+      "zone_id": 3,
+      "section_id": "SEC-003",
+      "section_name": "Unnamed section km 5.2",
+      "direction": "forward",
+      "first_lead_in_entry": {
+        "chainage_m": 4200.0,
+        "timestamp": "2026-01-15T19:03:46.608853+05:30",
+        "speed_kmh": 69.71,
+        "source": "simulated"
+      },
+      "active_window": "18:00-22:00",
+      "active_window_met": true,
+      "suppressed": false,
+      "alert_event": {
+        "fired": true,
+        "reason": "Alert fired: lead-in zone entered within active window.",
+        "timestamp": "2026-01-15T19:03:46.608853+05:30",
+        "reference_speed_kmh": 50,
+        "message_en": "Caution: Approaching Unnamed section km 5.2 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 5.2 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964"
+      },
+      "speed_at_alert_kmh": 69.71,
+      "speed_at_section_entry_kmh": 53.03,
+      "min_speed_inside_section_kmh": 52.12,
+      "data_source": "SIMULATED",
+      "time_shift_flag": "TIME-SHIFTED FOR DEMO"
+    },
+    {
+      "zone_id": 7,
+      "section_id": "SEC-004",
+      "section_name": "Unnamed section km 7.0",
+      "direction": "forward",
+      "first_lead_in_entry": {
+        "chainage_m": 6000.0,
+        "timestamp": "2026-01-15T19:05:20.115334+05:30",
+        "speed_kmh": 71.35,
+        "source": "simulated"
+      },
+      "active_window": "18:00-22:00",
+      "active_window_met": true,
+      "suppressed": false,
+      "alert_event": {
+        "fired": true,
+        "reason": "Alert fired: lead-in zone entered within active window.",
+        "timestamp": "2026-01-15T19:05:20.115334+05:30",
+        "reference_speed_kmh": 50,
+        "message_en": "Caution: Approaching Unnamed section km 7.0 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 7.0 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964"
+      },
+      "speed_at_alert_kmh": 71.35,
+      "speed_at_section_entry_kmh": 55.74,
+      "min_speed_inside_section_kmh": 50.74,
+      "data_source": "SIMULATED",
+      "time_shift_flag": "TIME-SHIFTED FOR DEMO"
+    },
+    {
+      "zone_id": 9,
+      "section_id": "SEC-005",
+      "section_name": "Unnamed section km 7.5",
+      "direction": "forward",
+      "first_lead_in_entry": {
+        "chainage_m": 6450.0,
+        "timestamp": "2026-01-15T19:05:42.679255+05:30",
+        "speed_kmh": 70.12,
+        "source": "simulated"
+      },
+      "active_window": "18:00-22:00",
+      "active_window_met": true,
+      "suppressed": false,
+      "alert_event": {
+        "fired": true,
+        "reason": "Alert fired: lead-in zone entered within active window.",
+        "timestamp": "2026-01-15T19:05:42.679255+05:30",
+        "reference_speed_kmh": 50,
+        "message_en": "Caution: Approaching Unnamed section km 7.5 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 7.5 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964"
+      },
+      "speed_at_alert_kmh": 70.12,
+      "speed_at_section_entry_kmh": 50.6,
+      "min_speed_inside_section_kmh": 50.6,
+      "data_source": "SIMULATED",
+      "time_shift_flag": "TIME-SHIFTED FOR DEMO"
+    }
+  ],
+  "demo_notice": "TIME-SHIFTED FOR DEMO"
+}

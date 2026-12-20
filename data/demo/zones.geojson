@@ -1,0 +1,2078 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "schema": "alert-zone-planner-proposed-v1",
+    "schema_note": "Proposed research/planning export schema. Not claimed to be compatible with NHAI or telecom systems.",
+    "corridor_id": 1,
+    "corridor_name": "NH-44 Murthal-Ganaur Village Stretch",
+    "corridor_ref": "NH44",
+    "osm_attribution": "(c) OpenStreetMap contributors, ODbL",
+    "zone_count": 10
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "SEC-001-forward",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.07310242784358,
+              29.026091912058476
+            ],
+            [
+              77.07288957437332,
+              29.026836983868442
+            ],
+            [
+              77.0728882937532,
+              29.02684155042412
+            ],
+            [
+              77.07166986897586,
+              29.03126884627876
+            ],
+            [
+              77.07162336024273,
+              29.031437874418483
+            ],
+            [
+              77.07162250880063,
+              29.031441009667937
+            ],
+            [
+              77.07137668356246,
+              29.032358286576397
+            ],
+            [
+              77.07070938225,
+              29.034633390481257
+            ],
+            [
+              77.07068838057903,
+              29.03470499475275
+            ],
+            [
+              77.0706748227481,
+              29.03475129115897
+            ],
+            [
+              77.07067389168492,
+              29.034754511417102
+            ],
+            [
+              77.07062393059941,
+              29.034929560179297
+            ],
+            [
+              77.0705673586151,
+              29.035098426025645
+            ],
+            [
+              77.07055824194163,
+              29.035128882853645
+            ],
+            [
+              77.07045007751103,
+              29.035538296913483
+            ],
+            [
+              77.07021663732262,
+              29.036355663023105
+            ],
+            [
+              77.07141142789132,
+              29.036619199068063
+            ],
+            [
+              77.07164619138693,
+              29.035797165846358
+            ],
+            [
+              77.07164876164218,
+              29.035787814758777
+            ],
+            [
+              77.07175410545146,
+              29.035389059419586
+            ],
+            [
+              77.07180914200481,
+              29.035224771068208
+            ],
+            [
+              77.07181571070483,
+              29.035203586026743
+            ],
+            [
+              77.07186824978052,
+              29.03501949723253
+            ],
+            [
+              77.07188124962246,
+              29.034975104293768
+            ],
+            [
+              77.07190221979991,
+              29.034903604550863
+            ],
+            [
+              77.07257110650575,
+              29.032623004473294
+            ],
+            [
+              77.07257419765492,
+              29.03261198841503
+            ],
+            [
+              77.07282107207755,
+              29.03169075632133
+            ],
+            [
+              77.07286713622892,
+              29.031523336808444
+            ],
+            [
+              77.07408487855452,
+              29.027098332557102
+            ],
+            [
+              77.07429699819387,
+              29.026355798934297
+            ],
+            [
+              77.07511798057276,
+              29.02348581820542
+            ],
+            [
+              77.07392346682896,
+              29.023221850700953
+            ],
+            [
+              77.07310242784358,
+              29.026091912058476
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 1,
+        "section_id": "SEC-001",
+        "section_name": "Unnamed section km 2.2",
+        "direction": "forward",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 1250.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.074521,
+            29.023354
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 2.2 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 2.2 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 49.914,
+        "priority_rank": 1,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-001",
+          "start_m": 2250.0,
+          "end_m": 2750.0,
+          "length_m": 500.0,
+          "section_class": "junction-only",
+          "exposure_score": 36.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 2,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 3,
+            "habitation_bins": 8
+          },
+          "priority_breakdown": {
+            "exposure_score": 36.5,
+            "exposure_component": 36.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 54.7,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 4.7,
+            "speed_gap_factor": 1.094,
+            "time_window_weight": 1.25,
+            "final_score": 49.914,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 63,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-001-reverse",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.07137668356248,
+              29.032358286576354
+            ],
+            [
+              77.07070938225,
+              29.034633390481257
+            ],
+            [
+              77.07068838057903,
+              29.03470499475275
+            ],
+            [
+              77.0706748227481,
+              29.03475129115897
+            ],
+            [
+              77.07067389168492,
+              29.034754511417102
+            ],
+            [
+              77.07062393059941,
+              29.034929560179297
+            ],
+            [
+              77.0705673586151,
+              29.035098426025645
+            ],
+            [
+              77.07055824194163,
+              29.035128882853645
+            ],
+            [
+              77.07045007751103,
+              29.035538296913483
+            ],
+            [
+              77.06840257100681,
+              29.042707020963643
+            ],
+            [
+              77.06828356966952,
+              29.043123617115164
+            ],
+            [
+              77.06771743031909,
+              29.045105638456373
+            ],
+            [
+              77.0689123194346,
+              29.045369187797533
+            ],
+            [
+              77.0694784329521,
+              29.043387175721577
+            ],
+            [
+              77.0695974293686,
+              29.04297057973662
+            ],
+            [
+              77.07164619138693,
+              29.035797165846358
+            ],
+            [
+              77.07164876164218,
+              29.035787814758777
+            ],
+            [
+              77.07175410545146,
+              29.035389059419586
+            ],
+            [
+              77.07180914200481,
+              29.035224771068208
+            ],
+            [
+              77.07181571070483,
+              29.035203586026743
+            ],
+            [
+              77.07186824978052,
+              29.03501949723253
+            ],
+            [
+              77.07188124962246,
+              29.034975104293768
+            ],
+            [
+              77.07190221979991,
+              29.034903604550863
+            ],
+            [
+              77.07257110650575,
+              29.032623004473294
+            ],
+            [
+              77.07257419765492,
+              29.03261198841503
+            ],
+            [
+              77.07267407570825,
+              29.032239287080817
+            ],
+            [
+              77.07147508585733,
+              29.031991108173106
+            ],
+            [
+              77.07137668356248,
+              29.032358286576354
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 2,
+        "section_id": "SEC-001",
+        "section_name": "Unnamed section km 2.2",
+        "direction": "reverse",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 3750.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.068315,
+            29.045237
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 2.2 (junction-only, reversebound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 2.2 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 49.914,
+        "priority_rank": 1,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-001",
+          "start_m": 2250.0,
+          "end_m": 2750.0,
+          "length_m": 500.0,
+          "section_class": "junction-only",
+          "exposure_score": 36.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 2,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 3,
+            "habitation_bins": 8
+          },
+          "priority_breakdown": {
+            "exposure_score": 36.5,
+            "exposure_component": 36.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 54.7,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 4.7,
+            "speed_gap_factor": 1.094,
+            "time_window_weight": 1.25,
+            "final_score": 49.914,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 63,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-003-forward",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.06599339578158,
+              29.05123808660332
+            ],
+            [
+              77.0656147904873,
+              29.05259127720003
+            ],
+            [
+              77.06501711386056,
+              29.05472773177189
+            ],
+            [
+              77.06435399150301,
+              29.056973675987333
+            ],
+            [
+              77.06380330513058,
+              29.058838692920972
+            ],
+            [
+              77.06378162828237,
+              29.058912013160814
+            ],
+            [
+              77.06373728825517,
+              29.059062145653233
+            ],
+            [
+              77.06373690438546,
+              29.059063452105782
+            ],
+            [
+              77.06371790402463,
+              29.05912845203997
+            ],
+            [
+              77.06359751950163,
+              29.059540955240205
+            ],
+            [
+              77.06479103756806,
+              29.059809837900186
+            ],
+            [
+              77.06491132742595,
+              29.059397642388895
+            ],
+            [
+              77.06493010600477,
+              29.05933339859759
+            ],
+            [
+              77.06497419273241,
+              29.05918411778381
+            ],
+            [
+              77.06499587271819,
+              29.05911078403202
+            ],
+            [
+              77.06554660946952,
+              29.057245522746236
+            ],
+            [
+              77.0662106979511,
+              29.05499621723975
+            ],
+            [
+              77.06621262817843,
+              29.054989502889594
+            ],
+            [
+              77.06681121352858,
+              29.052849710455924
+            ],
+            [
+              77.06718980328026,
+              29.051496518759002
+            ],
+            [
+              77.06780223909043,
+              29.04930713204702
+            ],
+            [
+              77.06660584924897,
+              29.049048728436688
+            ],
+            [
+              77.06599339578158,
+              29.05123808660332
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 3,
+        "section_id": "SEC-003",
+        "section_name": "Unnamed section km 5.2",
+        "direction": "forward",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 4200.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.067204,
+            29.049178
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 5.2 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 5.2 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 47.961,
+        "priority_rank": 2,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-003",
+          "start_m": 5200.0,
+          "end_m": 5400.0,
+          "length_m": 200.0,
+          "section_class": "junction-only",
+          "exposure_score": 35.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 1,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 5,
+            "habitation_bins": 4
+          },
+          "priority_breakdown": {
+            "exposure_score": 35.5,
+            "exposure_component": 35.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 54.04,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 4.04,
+            "speed_gap_factor": 1.0808,
+            "time_window_weight": 1.25,
+            "final_score": 47.961,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 27,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-003-reverse",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.06380330513058,
+              29.058838692920972
+            ],
+            [
+              77.06378162828237,
+              29.058912013160814
+            ],
+            [
+              77.06373728825517,
+              29.059062145653233
+            ],
+            [
+              77.06373690438546,
+              29.059063452105782
+            ],
+            [
+              77.06371790402463,
+              29.05912845203997
+            ],
+            [
+              77.06297579363743,
+              29.0616712806346
+            ],
+            [
+              77.0618752611421,
+              29.06531050295691
+            ],
+            [
+              77.06138645355881,
+              29.066926696824247
+            ],
+            [
+              77.06098321188777,
+              29.068260145186038
+            ],
+            [
+              77.06217413300483,
+              29.06853811171197
+            ],
+            [
+              77.06257735090578,
+              29.067204690449618
+            ],
+            [
+              77.06306613895974,
+              29.065588498741782
+            ],
+            [
+              77.06416732154833,
+              29.061946986006184
+            ],
+            [
+              77.06416867157071,
+              29.06194244211745
+            ],
+            [
+              77.06491132742522,
+              29.0593976423914
+            ],
+            [
+              77.06493010600477,
+              29.05933339859759
+            ],
+            [
+              77.06497419273241,
+              29.05918411778381
+            ],
+            [
+              77.06499587271819,
+              29.05911078403202
+            ],
+            [
+              77.06530479349924,
+              29.05806452420321
+            ],
+            [
+              77.06411216688863,
+              29.057792674299762
+            ],
+            [
+              77.06380330513058,
+              29.058838692920972
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 4,
+        "section_id": "SEC-003",
+        "section_name": "Unnamed section km 5.2",
+        "direction": "reverse",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 6400.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.061579,
+            29.068399
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 5.2 (junction-only, reversebound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 5.2 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 47.961,
+        "priority_rank": 2,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-003",
+          "start_m": 5200.0,
+          "end_m": 5400.0,
+          "length_m": 200.0,
+          "section_class": "junction-only",
+          "exposure_score": 35.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 1,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 5,
+            "habitation_bins": 4
+          },
+          "priority_breakdown": {
+            "exposure_score": 35.5,
+            "exposure_component": 35.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 54.04,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 4.04,
+            "speed_gap_factor": 1.0808,
+            "time_window_weight": 1.25,
+            "final_score": 47.961,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 27,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-002-forward",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.07070938225,
+              29.034633390481257
+            ],
+            [
+              77.07068838057903,
+              29.03470499475275
+            ],
+            [
+              77.0706748227481,
+              29.03475129115897
+            ],
+            [
+              77.07067389168492,
+              29.034754511417102
+            ],
+            [
+              77.07062393059941,
+              29.034929560179297
+            ],
+            [
+              77.0705673586151,
+              29.035098426025645
+            ],
+            [
+              77.07055824194163,
+              29.035128882853645
+            ],
+            [
+              77.07045007751103,
+              29.035538296913483
+            ],
+            [
+              77.06840257100681,
+              29.042707020963643
+            ],
+            [
+              77.06828356966952,
+              29.043123617115164
+            ],
+            [
+              77.06771743031909,
+              29.045105638456373
+            ],
+            [
+              77.0689123194346,
+              29.045369187797533
+            ],
+            [
+              77.0694784329521,
+              29.043387175721577
+            ],
+            [
+              77.0695974293686,
+              29.04297057973662
+            ],
+            [
+              77.07164619138693,
+              29.035797165846358
+            ],
+            [
+              77.07164876164218,
+              29.035787814758777
+            ],
+            [
+              77.07175410545146,
+              29.035389059419586
+            ],
+            [
+              77.07180914200481,
+              29.035224771068208
+            ],
+            [
+              77.07181571070483,
+              29.035203586026743
+            ],
+            [
+              77.07186824978052,
+              29.03501949723253
+            ],
+            [
+              77.07188124962246,
+              29.034975104293768
+            ],
+            [
+              77.07190221979991,
+              29.034903604550863
+            ],
+            [
+              77.0724236387308,
+              29.03312581060641
+            ],
+            [
+              77.07123082154055,
+              29.032855597908295
+            ],
+            [
+              77.07070938225,
+              29.034633390481257
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 5,
+        "section_id": "SEC-002",
+        "section_name": "Unnamed section km 3.4",
+        "direction": "forward",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 2350.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.071827,
+            29.032991
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 3.4 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 3.4 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 23.463,
+        "priority_rank": 3,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-002",
+          "start_m": 3350.0,
+          "end_m": 3750.0,
+          "length_m": 400.0,
+          "section_class": "junction-only",
+          "exposure_score": 17.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 1,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 4,
+            "habitation_bins": 5
+          },
+          "priority_breakdown": {
+            "exposure_score": 17.5,
+            "exposure_component": 17.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 53.63,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 3.63,
+            "speed_gap_factor": 1.0726,
+            "time_window_weight": 1.25,
+            "final_score": 23.463,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 51,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-002-reverse",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.06840257100681,
+              29.042707020963643
+            ],
+            [
+              77.06828356966952,
+              29.043123617115164
+            ],
+            [
+              77.06730344805025,
+              29.046554922535567
+            ],
+            [
+              77.06730271966438,
+              29.046557499207573
+            ],
+            [
+              77.06599339578158,
+              29.05123808660332
+            ],
+            [
+              77.0656147904873,
+              29.05259127720003
+            ],
+            [
+              77.0652578920576,
+              29.05386705584485
+            ],
+            [
+              77.06645433742531,
+              29.05412546271375
+            ],
+            [
+              77.06681121352858,
+              29.052849710455924
+            ],
+            [
+              77.06718980328026,
+              29.051496518759002
+            ],
+            [
+              77.06849872108211,
+              29.046817187171587
+            ],
+            [
+              77.0694784329521,
+              29.043387175721577
+            ],
+            [
+              77.0695974293686,
+              29.04297057973662
+            ],
+            [
+              77.06991200642516,
+              29.041869197507147
+            ],
+            [
+              77.0687171573999,
+              29.041605651150842
+            ],
+            [
+              77.06840257100681,
+              29.042707020963643
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 6,
+        "section_id": "SEC-002",
+        "section_name": "Unnamed section km 3.4",
+        "direction": "reverse",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 4750.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.065856,
+            29.053996
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 3.4 (junction-only, reversebound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 3.4 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 23.463,
+        "priority_rank": 3,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-002",
+          "start_m": 3350.0,
+          "end_m": 3750.0,
+          "length_m": 400.0,
+          "section_class": "junction-only",
+          "exposure_score": 17.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 1,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 4,
+            "habitation_bins": 5
+          },
+          "priority_breakdown": {
+            "exposure_score": 17.5,
+            "exposure_component": 17.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 53.63,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 3.63,
+            "speed_gap_factor": 1.0726,
+            "time_window_weight": 1.25,
+            "final_score": 23.463,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 51,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-004-forward",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.0618752611421,
+              29.06531050295691
+            ],
+            [
+              77.06138645355881,
+              29.066926696824247
+            ],
+            [
+              77.06093393305555,
+              29.068423099318096
+            ],
+            [
+              77.06032451213905,
+              29.07021761790811
+            ],
+            [
+              77.0602896074649,
+              29.07031058870612
+            ],
+            [
+              77.06027282117735,
+              29.07033813374093
+            ],
+            [
+              77.06018009933689,
+              29.070454073463072
+            ],
+            [
+              77.06005165288742,
+              29.07060148873022
+            ],
+            [
+              77.06002160146309,
+              29.070639198304402
+            ],
+            [
+              77.05999530579736,
+              29.070679014699955
+            ],
+            [
+              77.05997295607501,
+              29.07072064994971
+            ],
+            [
+              77.05990766643444,
+              29.070857026707515
+            ],
+            [
+              77.05974907586914,
+              29.071188203112946
+            ],
+            [
+              77.05972656218013,
+              29.071243408852087
+            ],
+            [
+              77.0596711613003,
+              29.071406608653955
+            ],
+            [
+              77.05965811117508,
+              29.071452192688163
+            ],
+            [
+              77.05958670943137,
+              29.07175699245634
+            ],
+            [
+              77.05957996291019,
+              29.07179136804342
+            ],
+            [
+              77.05953496124388,
+              29.07207496792334
+            ],
+            [
+              77.05953373001603,
+              29.072083186859473
+            ],
+            [
+              77.0593341216584,
+              29.073499386373157
+            ],
+            [
+              77.05929940420793,
+              29.07374580543535
+            ],
+            [
+              77.05925883267275,
+              29.073919785705524
+            ],
+            [
+              77.0588800734244,
+              29.075181679660073
+            ],
+            [
+              77.06007166416059,
+              29.075457692018535
+            ],
+            [
+              77.0604547890243,
+              29.074181203477604
+            ],
+            [
+              77.06046261591466,
+              29.074151827896888
+            ],
+            [
+              77.06051151471428,
+              29.073942127738366
+            ],
+            [
+              77.06051938448695,
+              29.073899982805024
+            ],
+            [
+              77.06055708093086,
+              29.073632396745257
+            ],
+            [
+              77.06075609084846,
+              29.07222032392462
+            ],
+            [
+              77.06079769548256,
+              29.071958112481383
+            ],
+            [
+              77.06085969263688,
+              29.071693445708966
+            ],
+            [
+              77.0608978873769,
+              29.07158092787832
+            ],
+            [
+              77.06104352472394,
+              29.07127679377318
+            ],
+            [
+              77.06107819953071,
+              29.07120436351461
+            ],
+            [
+              77.06116624980565,
+              29.071103308840254
+            ],
+            [
+              77.0611811426311,
+              29.071085472820275
+            ],
+            [
+              77.06130254219762,
+              29.070933672389117
+            ],
+            [
+              77.06134158386604,
+              29.070877979615478
+            ],
+            [
+              77.06140118346863,
+              29.07078017939581
+            ],
+            [
+              77.06142427069801,
+              29.070738008653713
+            ],
+            [
+              77.0614431256623,
+              29.07069424367459
+            ],
+            [
+              77.0614975249015,
+              29.070549343477083
+            ],
+            [
+              77.0615028129544,
+              29.070534548808208
+            ],
+            [
+              77.06211740319905,
+              29.06872474661065
+            ],
+            [
+              77.06212246222202,
+              29.068708982080146
+            ],
+            [
+              77.06257735090578,
+              29.067204690449618
+            ],
+            [
+              77.06306613895974,
+              29.065588498741782
+            ],
+            [
+              77.06322881430816,
+              29.0650505608199
+            ],
+            [
+              77.06203793839055,
+              29.064772579526018
+            ],
+            [
+              77.0618752611421,
+              29.06531050295691
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 7,
+        "section_id": "SEC-004",
+        "section_name": "Unnamed section km 7.0",
+        "direction": "forward",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 6000.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.062633,
+            29.064912
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 7.0 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 7.0 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 21.416,
+        "priority_rank": 4,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-004",
+          "start_m": 7000.0,
+          "end_m": 7200.0,
+          "length_m": 200.0,
+          "section_class": "junction-only",
+          "exposure_score": 16.0,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 0,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 3,
+            "habitation_bins": 4
+          },
+          "priority_breakdown": {
+            "exposure_score": 16.0,
+            "exposure_component": 16.0,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 53.54,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 3.54,
+            "speed_gap_factor": 1.0708,
+            "time_window_weight": 1.25,
+            "final_score": 21.416,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 27,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-004-reverse",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.05933412165842,
+              29.07349938637302
+            ],
+            [
+              77.05929940420793,
+              29.07374580543535
+            ],
+            [
+              77.05925883267275,
+              29.073919785705524
+            ],
+            [
+              77.05879140371337,
+              29.075477092146613
+            ],
+            [
+              77.05879051175762,
+              29.075480098757996
+            ],
+            [
+              77.05877722263796,
+              29.075525426496263
+            ],
+            [
+              77.05876432395495,
+              29.07556650715397
+            ],
+            [
+              77.05873093120096,
+              29.075671340647023
+            ],
+            [
+              77.05872887684673,
+              29.075677951053937
+            ],
+            [
+              77.05833567056138,
+              29.07697544678224
+            ],
+            [
+              77.05806171151714,
+              29.077879394218826
+            ],
+            [
+              77.05789295361359,
+              29.078434944949915
+            ],
+            [
+              77.05747444324821,
+              29.079812752575126
+            ],
+            [
+              77.05736643842393,
+              29.080168361617986
+            ],
+            [
+              77.05716213823179,
+              29.080840949313565
+            ],
+            [
+              77.0562338251854,
+              29.08389677348461
+            ],
+            [
+              77.0574245810046,
+              29.084175888179562
+            ],
+            [
+              77.0583528617658,
+              29.081120052733933
+            ],
+            [
+              77.05855716094104,
+              29.080447442512142
+            ],
+            [
+              77.05866516067506,
+              29.080091836548036
+            ],
+            [
+              77.05908364919871,
+              29.078714047830946
+            ],
+            [
+              77.0592524447672,
+              29.07815835173287
+            ],
+            [
+              77.0595265300029,
+              29.077253953394134
+            ],
+            [
+              77.05991872127206,
+              29.075959757141455
+            ],
+            [
+              77.05995136973713,
+              29.075857256521477
+            ],
+            [
+              77.05995198128397,
+              29.075855322745507
+            ],
+            [
+              77.05996658102897,
+              29.075808822694054
+            ],
+            [
+              77.05996928991581,
+              29.075799898557047
+            ],
+            [
+              77.05998344858948,
+              29.075751602939803
+            ],
+            [
+              77.0604547890243,
+              29.074181203477604
+            ],
+            [
+              77.06046261591466,
+              29.074151827896888
+            ],
+            [
+              77.06051151471428,
+              29.073942127738366
+            ],
+            [
+              77.06051938448695,
+              29.073899982805024
+            ],
+            [
+              77.06055708092893,
+              29.073632396758978
+            ],
+            [
+              77.06055714425766,
+              29.07363194741542
+            ],
+            [
+              77.0593341869713,
+              29.073498922990233
+            ],
+            [
+              77.05933412165842,
+              29.07349938637302
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 8,
+        "section_id": "SEC-004",
+        "section_name": "Unnamed section km 7.0",
+        "direction": "reverse",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 8200.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.056829,
+            29.084036
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 7.0 (junction-only, reversebound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 7.0 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 21.416,
+        "priority_rank": 4,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-004",
+          "start_m": 7000.0,
+          "end_m": 7200.0,
+          "length_m": 200.0,
+          "section_class": "junction-only",
+          "exposure_score": 16.0,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 0,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 3,
+            "habitation_bins": 4
+          },
+          "priority_breakdown": {
+            "exposure_score": 16.0,
+            "exposure_component": 16.0,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 53.54,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 3.54,
+            "speed_gap_factor": 1.0708,
+            "time_window_weight": 1.25,
+            "final_score": 21.416,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 27,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-005-forward",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.06032451213905,
+              29.07021761790811
+            ],
+            [
+              77.0602896074649,
+              29.07031058870612
+            ],
+            [
+              77.06027282117735,
+              29.07033813374093
+            ],
+            [
+              77.06018009933689,
+              29.070454073463072
+            ],
+            [
+              77.06005165288742,
+              29.07060148873022
+            ],
+            [
+              77.06002160146309,
+              29.070639198304402
+            ],
+            [
+              77.05999530579736,
+              29.070679014699955
+            ],
+            [
+              77.05997295607501,
+              29.07072064994971
+            ],
+            [
+              77.05990766643444,
+              29.070857026707515
+            ],
+            [
+              77.05974907586914,
+              29.071188203112946
+            ],
+            [
+              77.05972656218013,
+              29.071243408852087
+            ],
+            [
+              77.0596711613003,
+              29.071406608653955
+            ],
+            [
+              77.05965811117508,
+              29.071452192688163
+            ],
+            [
+              77.05958670943137,
+              29.07175699245634
+            ],
+            [
+              77.05957996291019,
+              29.07179136804342
+            ],
+            [
+              77.05953496124388,
+              29.07207496792334
+            ],
+            [
+              77.05953373001603,
+              29.072083186859473
+            ],
+            [
+              77.0593341216584,
+              29.073499386373157
+            ],
+            [
+              77.05929940420793,
+              29.07374580543535
+            ],
+            [
+              77.05925883267275,
+              29.073919785705524
+            ],
+            [
+              77.05879140371337,
+              29.075477092146613
+            ],
+            [
+              77.05879051175762,
+              29.075480098757996
+            ],
+            [
+              77.05877722263796,
+              29.075525426496263
+            ],
+            [
+              77.05876432395495,
+              29.07556650715397
+            ],
+            [
+              77.05873093120096,
+              29.075671340647023
+            ],
+            [
+              77.05872887684673,
+              29.075677951053937
+            ],
+            [
+              77.05833567056138,
+              29.07697544678224
+            ],
+            [
+              77.05806171151714,
+              29.077879394218826
+            ],
+            [
+              77.05789295361359,
+              29.078434944949915
+            ],
+            [
+              77.0578224876242,
+              29.078666933412876
+            ],
+            [
+              77.05901318992753,
+              29.078946023099565
+            ],
+            [
+              77.05908364921576,
+              29.07871404777481
+            ],
+            [
+              77.0592524447672,
+              29.07815835173287
+            ],
+            [
+              77.0595265300029,
+              29.077253953394134
+            ],
+            [
+              77.05991872127206,
+              29.075959757141455
+            ],
+            [
+              77.05995136973713,
+              29.075857256521477
+            ],
+            [
+              77.05995198128397,
+              29.075855322745507
+            ],
+            [
+              77.05996658102897,
+              29.075808822694054
+            ],
+            [
+              77.05996928991581,
+              29.075799898557047
+            ],
+            [
+              77.05998344858948,
+              29.075751602939803
+            ],
+            [
+              77.0604547890243,
+              29.074181203477604
+            ],
+            [
+              77.06046261591466,
+              29.074151827896888
+            ],
+            [
+              77.06051151471428,
+              29.073942127738366
+            ],
+            [
+              77.06051938448695,
+              29.073899982805024
+            ],
+            [
+              77.06055708093086,
+              29.073632396745257
+            ],
+            [
+              77.06075609084846,
+              29.07222032392462
+            ],
+            [
+              77.06079769548256,
+              29.071958112481383
+            ],
+            [
+              77.06085969263688,
+              29.071693445708966
+            ],
+            [
+              77.0608978873769,
+              29.07158092787832
+            ],
+            [
+              77.06104352472394,
+              29.07127679377318
+            ],
+            [
+              77.06107819953071,
+              29.07120436351461
+            ],
+            [
+              77.06116624980565,
+              29.071103308840254
+            ],
+            [
+              77.0611811426311,
+              29.071085472820275
+            ],
+            [
+              77.06130254219762,
+              29.070933672389117
+            ],
+            [
+              77.06134158386604,
+              29.070877979615478
+            ],
+            [
+              77.06140118346863,
+              29.07078017939581
+            ],
+            [
+              77.06142427069801,
+              29.070738008653713
+            ],
+            [
+              77.0614431256623,
+              29.07069424367459
+            ],
+            [
+              77.0614975249015,
+              29.070549343477083
+            ],
+            [
+              77.0615028129544,
+              29.070534548808208
+            ],
+            [
+              77.06202815187264,
+              29.068987571373906
+            ],
+            [
+              77.06084734425359,
+              29.068678074823477
+            ],
+            [
+              77.06032451213905,
+              29.07021761790811
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 9,
+        "section_id": "SEC-005",
+        "section_name": "Unnamed section km 7.5",
+        "direction": "forward",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 6450.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.061438,
+            29.068833
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 7.5 (junction-only, forwardbound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 7.5 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 18.373,
+        "priority_rank": 5,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-005",
+          "start_m": 7450.0,
+          "end_m": 7600.0,
+          "length_m": 150.0,
+          "section_class": "junction-only",
+          "exposure_score": 13.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 0,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 2,
+            "habitation_bins": 3
+          },
+          "priority_breakdown": {
+            "exposure_score": 13.5,
+            "exposure_component": 13.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 54.44,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 4.44,
+            "speed_gap_factor": 1.0888,
+            "time_window_weight": 1.25,
+            "final_score": 18.373,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 21,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SEC-005-reverse",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.05806171151714,
+              29.077879394218826
+            ],
+            [
+              77.05789295361359,
+              29.078434944949915
+            ],
+            [
+              77.05747444324821,
+              29.079812752575126
+            ],
+            [
+              77.05736643842393,
+              29.080168361617986
+            ],
+            [
+              77.05716213823179,
+              29.080840949313565
+            ],
+            [
+              77.05588136649104,
+              29.08505695432396
+            ],
+            [
+              77.05553687299397,
+              29.086128382393763
+            ],
+            [
+              77.05521726376425,
+              29.08712249308579
+            ],
+            [
+              77.05513879046973,
+              29.087366568706525
+            ],
+            [
+              77.05632486630256,
+              29.087660782979626
+            ],
+            [
+              77.05640333734944,
+              29.087416705503102
+            ],
+            [
+              77.05672293063667,
+              29.086422608366924
+            ],
+            [
+              77.0570686226671,
+              29.08534741367063
+            ],
+            [
+              77.0570709850593,
+              29.085339857222202
+            ],
+            [
+              77.0583528617658,
+              29.081120052733933
+            ],
+            [
+              77.05855716094104,
+              29.080447442512142
+            ],
+            [
+              77.05866516067506,
+              29.080091836548036
+            ],
+            [
+              77.05908364919871,
+              29.078714047830946
+            ],
+            [
+              77.0592524447672,
+              29.07815835173287
+            ],
+            [
+              77.05941008383495,
+              29.077638192449637
+            ],
+            [
+              77.05821922103064,
+              29.077359682119784
+            ],
+            [
+              77.05806171151714,
+              29.077879394218826
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 10,
+        "section_id": "SEC-005",
+        "section_name": "Unnamed section km 7.5",
+        "direction": "reverse",
+        "lead_in_distance_m": 1000.0,
+        "lead_in_start_m": 8600.0,
+        "lead_in_location": {
+          "type": "Point",
+          "coordinates": [
+            77.055732,
+            29.087514
+          ]
+        },
+        "active_hours": "18:00-22:00",
+        "message_en": "Caution: Approaching Unnamed section km 7.5 (junction-only, reversebound). Planning reference speed: 50 km/h (planning reference only, not a legal speed limit).",
+        "message_hi": "\u0938\u093e\u0935\u0927\u093e\u0928: \u0906\u0917\u0947 Unnamed section km 7.5 (junction-only) \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u0939\u0948\u0964 \u0905\u0928\u0941\u0936\u0902\u0938\u093f\u0924 \u092f\u094b\u091c\u0928\u093e \u0917\u0924\u093f: 50 \u0915\u093f\u092e\u0940/\u0918\u0902\u091f\u093e (\u0915\u0947\u0935\u0932 \u092f\u094b\u091c\u0928\u093e \u0938\u0902\u0926\u0930\u094d\u092d, \u0935\u0948\u0927\u093e\u0928\u093f\u0915 \u0917\u0924\u093f \u0938\u0940\u092e\u093e \u0928\u0939\u0940\u0902)\u0964",
+        "reference_speed_kmh": 50,
+        "reference_speed_note": "Planning reference speed only; authorities determine enforceable limits under MV Act Sec 112.",
+        "priority_score": 18.373,
+        "priority_rank": 5,
+        "repeat_alert_suppression_minutes": 30,
+        "evidence": {
+          "section_code": "SEC-005",
+          "start_m": 7450.0,
+          "end_m": 7600.0,
+          "length_m": 150.0,
+          "section_class": "junction-only",
+          "exposure_score": 13.5,
+          "features": {
+            "buildings": 0,
+            "bus_stops": 0,
+            "schools": 0,
+            "markets_shops": 0,
+            "crossings": 0,
+            "junctions": 1,
+            "service_roads": 2,
+            "habitation_bins": 3
+          },
+          "priority_breakdown": {
+            "exposure_score": 13.5,
+            "exposure_component": 13.5,
+            "reference_speed_kmh": 50,
+            "observed_mean_kmh": 54.44,
+            "observed_p85_kmh": null,
+            "speed_gap_kmh": 4.44,
+            "speed_gap_factor": 1.0888,
+            "time_window_weight": 1.25,
+            "final_score": 18.373,
+            "data_source_flag": "SIMULATED",
+            "speed_sample_flag": "insufficient sample - indicative only",
+            "n_passes": 3,
+            "n_observations": 21,
+            "simulated_contribution": true,
+            "simulated_note": "Speed gap and time-window weight derived from SIMULATED trips only."
+          }
+        },
+        "data_quality_flags": [
+          "missing_mapped_buildings",
+          "no_osm_place_within_500m",
+          "no_mapped_crossings_in_osm",
+          "simulated_speed_data",
+          "insufficient sample - indicative only"
+        ],
+        "generated_at": "2026-12-20T15:36:20.850941+00:00",
+        "config_snapshot_hash": "f16627128c550109"
+      }
+    }
+  ]
+}

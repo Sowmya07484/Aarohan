@@ -1,0 +1,7 @@
+Django>=5.0
+shapely>=2.0
+pyproj>=3.6
+requests>=2.31
+pytest>=8.0
+pytest-django>=4.8
+django-cors-headers>=4.3

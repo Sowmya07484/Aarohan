@@ -1,0 +1,56 @@
+{
+  "_comment": "Configurable planning assumptions for Alert-Zone Planner for Village Stretches. These are configurable planning assumptions for research/planning purposes, NOT established universal engineering standards or legal speed limits.",
+  "bin_size_m": 50,
+  "proximities_m": {
+    "building": 40,
+    "bus_stop": 100,
+    "school": 150,
+    "market_shop": 100,
+    "crossing": 50,
+    "junction": 50,
+    "service_road": 50
+  },
+  "place_name_max_distance_m": 500,
+  "exposure_weights": {
+    "building": 1.0,
+    "bus_stop": 3.0,
+    "school": 4.0,
+    "market_shop": 2.5,
+    "crossing": 3.0,
+    "junction": 2.0,
+    "service_road": 1.5
+  },
+  "habitation_threshold": 3.0,
+  "gap_merge_tolerance_m": 100,
+  "min_section_length_m": 150,
+  "lead_in_distance_m": 1000,
+  "geofence_half_width_m": 60,
+  "repeat_alert_suppression_minutes": 30,
+  "active_window": {
+    "start": "18:00",
+    "end": "22:00"
+  },
+  "time_window_weights": {
+    "active_window": 1.25,
+    "outside_window": 1.0,
+    "no_speed_data": 1.0
+  },
+  "p85_min_sample": 15,
+  "reference_speeds_kmh": {
+    "_note": "Planning reference speeds only, NOT enforceable legal speed limits. Authorities alone determine enforceable limits under the Motor Vehicles Act, Section 112.",
+    "pedestrian_exposed": 30,
+    "junction_only": 50
+  },
+  "simulation": {
+    "_note": "Configurable synthetic speed profile for demonstration only. Does NOT represent actual traffic behaviour.",
+    "default_seed": 42,
+    "point_spacing_m": 25,
+    "base_cruise_kmh": 72.0,
+    "village_slowdown_kmh": 54.0,
+    "speed_noise_kmh": 4.0,
+    "default_start_time_utc": "2026-01-15T13:30:00Z"
+  },
+  "quality": {
+    "zero_building_stretch_threshold_m": 1000
+  }
+}
