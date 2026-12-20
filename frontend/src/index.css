@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+
+/*
+  Palette (5): survey-paper background, white surface, highway ink, slate muted,
+  and road-sign amber reserved for alert/warning meaning.
+*/
+:root {
+  --background: #f3f5f4;
+  --foreground: #14213d;
+  --surface: #ffffff;
+  --surface-foreground: #14213d;
+  --primary: #14213d;
+  --primary-foreground: #ffffff;
+  --muted: #e7ebea;
+  --muted-foreground: #5b6472;
+  --accent: #f2a900;
+  --accent-foreground: #14213d;
+  --border: #d6dcdb;
+  --ring: #14213d;
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Signature element: chainage ruler — minor ticks every 8px, major ticks every 80px, like km posts. */
+@utility chainage-ruler {
+  height: 10px;
+  background-image:
+    repeating-linear-gradient(to right, var(--foreground) 0 1px, transparent 1px 80px),
+    repeating-linear-gradient(to right, var(--muted-foreground) 0 1px, transparent 1px 8px);
+  background-size:
+    100% 10px,
+    100% 4px;
+  background-position:
+    0 0,
+    0 100%;
+  background-repeat: no-repeat;
+  opacity: 0.55;
+}
